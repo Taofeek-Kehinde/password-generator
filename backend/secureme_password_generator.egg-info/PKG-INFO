@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: secureme-password-generator
+Version: 0.1.0
+Summary: SecureMe Password Generator API
+Requires-Python: >=3.12
+Requires-Dist: fastapi[standard]>=0.128.1

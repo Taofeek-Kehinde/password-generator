@@ -1,0 +1,6 @@
+[project]
+name = "secureme-password-generator"
+version = "0.1.0"
+description = "SecureMe Password Generator API"
+requires-python = ">=3.12"
+dependencies = ["fastapi[standard]>=0.128.1"]
